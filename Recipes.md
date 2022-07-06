@@ -6,25 +6,24 @@
 
 ## Then, to make soups out of  bouillons you have to put at least 30oz of vegetables for every liter of Bouillons following those recipes:
 **Chicken bouillon +**
-     Potato = Chicken Soup
+     * Potato = Chicken Soup
 
 **Meat Bouillon +**
-     Potato = Potato Soup
-
-     Cabbage = Cabbage Soup
+     * Potato = Potato Soup
+     * Cabbage = Cabbage Soup
 
 **Fish Bouillon +**
-     Potato = Fish Soup
+     * Potato = Fish Soup
 **Mushroom Bouillon +**
-     Potato = Mushroom Soup
+     * Potato = Mushroom Soup
 **Bone Bouillon +**
-     any vegetable = Peasant Soup
+     * any vegetable = Peasant Soup
 ## Etc. recipes are:
 **Cabbage Soup +**
-     10 madder root per liter = Borscht
+     * 10 madder root per liter = Borscht
 **Curdled Milk +**
-     60oz of Cooked Eggs per liter = Okroshka
+     * 60oz of Cooked Eggs per liter = Okroshka
 **Salt Water +**
-     60oz of Cheese per liter = Cheese Soup
+     * 60oz of Cheese per liter = Cheese Soup
 **Milk +**
-     60oz of Rice Grains per liter = Milk Soup
+     * 60oz of Rice Grains per liter = Milk Soup
