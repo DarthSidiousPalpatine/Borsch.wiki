@@ -52,3 +52,16 @@
      * 60oz of Rice Grains per liter = Milk Soup
 
 ***
+
+## Compatibility Recipes:
+### Kvass mod:
+**Kvass +**
+
+     * 60oz of Cooked Eggs per liter = Kvass Okroshka
+
+***
+**Kissel +**
+
+     * 60oz of Potato per liter = Zhur
+
+***
